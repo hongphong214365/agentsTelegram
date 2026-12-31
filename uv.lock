@@ -447,15 +447,15 @@ wheels = [
 
 [[package]]
 name = "pytelegrambotapi"
-version = "4.37.1"
+version = "4.38.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "aiohttp" },
     { name = "requests" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/56/a1/a451e1907123d23c8d9d5d4bee1baf8fa151d48b29dab4cfe6570ba765da/pytelegrambotapi-4.37.1.tar.gz", hash = "sha256:349c06a4cce8f82d10cfc1bdc3395f750e19ea1413d445e944147d7736f58b59", size = 1434176, upload-time = "2026-10-17T13:14:14.619Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/0b/c9/1d2013ff758ee13b2f78183d46b86f2558055b6840a0869ca382fdb492ee/pytelegrambotapi-4.38.1.tar.gz", hash = "sha256:172e06c71ff993177122f735205fc1236a648cb02f5818649b0dcd24ad89a0f4", size = 1483734, upload-time = "2026-12-27T19:28:39.431Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/8f/21/8b8962cde18def7cb2bff73b6aa53fa4790a8d6e42c893ee5515de53a7c3/pytelegrambotapi-4.37.1-py3-none-any.whl", hash = "sha256:6d1741c6a3b66c2fb8fbfb5b64cc9f06824408a5c7811d9fe3e5fadd51c37d15", size = 341874, upload-time = "2026-10-17T13:14:12.734Z" },
+    { url = "https://files.pythonhosted.org/packages/24/22/bdcbae255d11a3c22aae3817c00eee630c8b1355fc30c95e071d7d6643b4/pytelegrambotapi-4.38.1-py3-none-any.whl", hash = "sha256:31d395d26358c8bc9c1de959780a5873d25c38470a7c68f2aa13fc1e43d4c9ba", size = 364222, upload-time = "2026-12-27T19:28:37.929Z" },
 ]
 
 [[package]]
